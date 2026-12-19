@@ -42,6 +42,10 @@ const SOURCES = {
   bip85: "wallet/bip-85/it.md",
   payjoin: "privacy/payjoin/it.md",
   grapheneos: "computer-security/grapheneos/it.md",
+  "watch-only": "wallet/sentinel/it.md",
+  nostr: "node/nostr/it.md",
+  "password-manager": "computer-security/keepass/it.md",
+  airgap: "wallet/electrum-airgap/it.md",
 };
 
 async function main() {
