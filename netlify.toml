@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# SPA fallback: ogni rotta serve index.html, il router client gestisce il resto.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
