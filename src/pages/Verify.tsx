@@ -2,8 +2,7 @@ import { SuiteBar } from "../components/SuiteBar";
 import { Icon } from "../components/Icon";
 import { useI18n } from "../i18n";
 
-// Aggiorna con l'URL reale del repository una volta pubblicato.
-const REPO_URL = "https://github.com/sats-suite/sats-suite";
+const REPO_URL = "https://github.com/francimolli/sats-suite";
 
 export function Verify() {
   const { t } = useI18n();
