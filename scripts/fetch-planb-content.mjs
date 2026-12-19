@@ -38,6 +38,10 @@ const SOURCES = {
   "no-kyc": "exchange/robosats/it.md",
   "verify-downloads": "computer-security/integrity-authenticity/it.md",
   "multisig": "wallet/sparrow-multisig/it.md",
+  "dice-seed": "wallet/generate-mnemonic-phrase/it.md",
+  bip85: "wallet/bip-85/it.md",
+  payjoin: "privacy/payjoin/it.md",
+  grapheneos: "computer-security/grapheneos/it.md",
 };
 
 async function main() {
