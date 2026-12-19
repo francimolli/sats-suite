@@ -1,5 +1,7 @@
 # Sats Suite
 
+**Live:** https://www.payinbitcoin.org · **Source:** https://github.com/francimolli/sats-suite
+
 A collection of **read-only Bitcoin tools** for understanding, self-custodying and
 living calmly with your bitcoin. Everything runs **client-side in your browser**:
 no private keys, no login, no tracking, no backend.
