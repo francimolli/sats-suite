@@ -34,6 +34,10 @@ const SOURCES = {
   "coin-control": "privacy/coin-control/it.md",
   "recovery-test": "wallet/recovery-test/it.md",
   "utxo-labelling": "privacy/utxo-labelling/it.md",
+  "run-a-node": "node/umbrel/it.md",
+  "no-kyc": "exchange/robosats/it.md",
+  "verify-downloads": "computer-security/integrity-authenticity/it.md",
+  "multisig": "wallet/sparrow-multisig/it.md",
 };
 
 async function main() {
